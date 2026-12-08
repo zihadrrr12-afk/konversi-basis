@@ -30,3 +30,4 @@ Hasil konversi dari Desimal (255):
 - Konversi dari 4 basis ke 4 basis
 - Validasi input (digit harus sesuai basis)
 - Mendukung bilangan bulat non-negatif
+- Konversi dihitung manual: pembagian berulang (desimal ke basis lain) dan perkalian bertingkat (basis lain ke desimal), tanpa fungsi bawaan seperti base_convert
